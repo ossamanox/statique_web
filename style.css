@@ -149,6 +149,7 @@ body {
 
 .c1_info img {
   width: 50px;
+  transition: transform 0.3s;
 }
 .cards_container {
   display: flex;
