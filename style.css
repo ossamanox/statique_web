@@ -1,14 +1,22 @@
 body {
   margin: 0;
   font-family: "Roboto", sans-serif;
+  padding-top: 50px;
 }
 
 .header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  box-sizing: border-box;
   background-color: #0171f9;
   display: flex;
   justify-content: space-between;
-  align-items: center;
+  align-items: center;  
   padding: 10px 50px;
+  /*border-radius: 0 0 30px 30px;*/
 }
 
 .logo {
@@ -39,6 +47,7 @@ body {
 }
 
 .landing-page {
+  
   background-color: #0171f9;
   display: flex;
   justify-content: space-between;
@@ -191,4 +200,19 @@ body {
 .footer a {
   color: lightgray;
   text-decoration : none ;
+}
+
+/*    about page CSS         */
+.abt-landing-page {
+  background-color: #0171f9;
+  /*                     */
+  padding: 25px 50px ;
+  border-radius: 0 0 50px 50px;
+  color: white;
+ justify-items: center; 
+ 
+}
+
+.abt-landing-page p {
+  width: 500px;
 }
