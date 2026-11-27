@@ -82,6 +82,7 @@ body {
 
 .trending-container {
   padding: 25px 50px;
+  overflow-x: auto;
 }
 
 .trending-container span {
@@ -102,17 +103,20 @@ body {
 
 .trending-cards {
   display: flex;
-  gap: 12px;
+  gap: 10px;
 }
 
 .card {
-  width: 300px;
-  background-color: #EEEEEE;
+  width: 280px;
+  
+  border: 1px solid grey;
+  box-shadow: 8px 10px 9px grey ;
   border-radius: 20px;
 }
 
 .card .thumb {
   border-radius: 20px 20px 0 0;
+  width: 280px;
 }
 
 .card-info {
@@ -151,6 +155,9 @@ body {
   width: 360px;
   background-color: #EEEEEE;
   border-radius: 20px;
+  border: 1px solid grey;
+  box-shadow: 8px 10px 9px grey ;
+  border-radius: 25px 25px 25px 25px;
 }
 
 .card1 .on_thumb {
